@@ -1,4 +1,3 @@
-
 # XOR Using NAND Gates
 
 ## Objective
@@ -25,9 +24,12 @@ its two inputs are different. It is also an ODD 1s detector.
 - Number of inputs: 2
 - Number of outputs: 1
 
-## Circuit Diagram
+## Circuit Diagrams
 
-![XOR Circuit](circuit.png)
+[Logisim Simulation File](circuit1.circ)
+               OR
+[Logisim Simulation File](circuit2.circ)
+
 
 ## Truth Table
 
