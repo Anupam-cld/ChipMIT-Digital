@@ -17,7 +17,7 @@ Continuous assignment statements are used to describe connections and logical re
 |------------------|-------------|
 | module | Begins the definition of a hardware block or circuit. |
 | top_module | Module name required by HDLBits for these exercises. |
-| endmodule | Marks the end of the module definition. |
+| endmodule | Marks the end of the module definition.(the circuit) |
 | input | Declares an input port through which a signal enters the module. |
 | output | Declares an output port through which a signal leaves the module. |
 | assign | Continuously drives a signal with the value of an expression. |
